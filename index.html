@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Where Do I Go? | Dadar Station Guide</title>
+  <meta name="description" content="Find your platform, pick an exit, read the signs, or get help at Dadar Railway Station. A guide by Khushi Chawan.">
+  <meta name="theme-color" content="#243e66">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script defer src="./guide.js?v=3"></script>
+  <script defer src="./app.js?v=3"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home"><img src="./assets/icon-192.png" alt="" width="44" height="44"><span>Where Do I Go?<small>DADAR STATION GUIDE</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#guide" data-tab="guide">Guide</a>
+        <a href="#map" data-tab="map">Map</a>
+        <a href="#route" data-tab="route">My route</a>
+        <a class="help-nav" href="#help" data-tab="help">Quick help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section id="home-view" data-view="home">
+      <div class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">DADAR RAILWAY STATION · MUMBAI</p>
+          <h1>Where do<br> I go<span>?</span></h1>
+          <p>Find your platform, pick the right exit, or work out what to do next at Dadar.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-grid"></div>
+          <div class="track track-west"></div><div class="track track-east"></div>
+          <div class="signal"><i></i><i></i><i></i><i></i></div>
+          <span class="art-station">DADAR</span>
+          <img src="./assets/mascot.png" alt="" width="154" height="288">
+          <span class="art-tag west">WESTERN · DDR</span><span class="art-tag east">CENTRAL · DR</span>
+        </div>
+      </div>
+      <div class="wrap home-content">
+        <div class="notice"><b aria-hidden="true">!</b><p>For today’s platform and bridge access, follow station signs, announcements and staff.</p></div>
+        <section class="chunk" aria-labelledby="start-title">
+          <div class="section-head"><h2 id="start-title">What do you need?</h2><a href="#guide">All questions</a></div>
+          <div class="quick-grid">
+            <a class="task task-west" href="#q/platform"><span data-icon="train"></span><strong>Find my platform</strong><small>Read the train indicator</small></a>
+            <a class="task task-map" href="#q/exit"><span data-icon="exit"></span><strong>Choose an exit</strong><small>Find Dadar East or West</small></a>
+            <a class="task task-lost" href="#q/lost"><span data-icon="pin"></span><strong>I’m lost</strong><small>Get your bearings again</small></a>
+            <a class="task task-help" href="#help"><span data-icon="phone"></span><strong>Get help</strong><small>Find staff or call for help</small></a>
+          </div>
+        </section>
+        <section class="chunk line-chunk" aria-labelledby="rail-title">
+          <div class="section-head"><h2 id="rail-title">Two railways, one Dadar</h2><a href="#map">Station map</a></div>
+          <div class="line-grid">
+            <a class="line-card western" href="#q/which-railway"><span>WESTERN RAILWAY</span><strong>DDR</strong><small>Platforms 1–7 · Dadar West</small></a>
+            <a class="line-card central" href="#q/which-railway"><span>CENTRAL RAILWAY</span><strong>DR</strong><small>Platforms 8–14, including 9A · Dadar East</small></a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="wrap inner" data-view="guide" hidden>
+      <p class="eyebrow">THE DIGITAL GUIDEBOOK</p>
+      <h1>Question finder</h1>
+      <p class="intro">Find the question that matches your moment.</p>
+      <form class="search finder" id="finder">
+        <label class="sr" for="guide-query">Search all questions</label>
+        <span class="search-icon" aria-hidden="true"></span>
+        <input id="guide-query" type="search" placeholder="Search by question, landmark or ticket code">
+        <button type="button" id="clear-search">Clear</button>
+      </form>
+      <div class="filters" id="filters" aria-label="Filter by chapter"></div>
+      <p id="results" role="status" class="results"></p>
+      <div id="questions"></div>
+    </section>
+
+    <section class="wrap inner" data-view="answer" hidden id="answer-view"></section>
+
+    <section class="wrap inner" data-view="map" hidden>
+      <p class="eyebrow">FINDING YOUR WAY AGAIN</p>
+      <h1>Dadar at a glance</h1>
+      <p class="intro">Use the two railway halves and a landmark to work out where you are.</p>
+      <figure class="map">
+        <a href="./assets/dadar-station-map.png" target="_blank" rel="noopener" aria-label="Open larger station map">
+          <img src="./assets/dadar-station-map.png" width="1920" height="742" alt="Field-survey sketch. Western platforms 1 to 7 are on the west side. Central platforms 8 to 14, including 9A, are on the east side. Tilak Bridge and the middle footbridge span both halves.">
+        </a>
+        <figcaption>Simplified guidebook map, drawn from a site survey and shown out of scale. <a href="./assets/dadar-station-map.png" target="_blank" rel="noopener">Open larger map</a></figcaption>
+      </figure>
+      <div class="line-grid">
+        <section class="line-card western"><span>DADAR WEST</span><strong>Western · DDR</strong><small>Senapati Bapat Marg, Dadar Metro, Kabutar Khana and the way to Shivaji Park.</small></section>
+        <section class="line-card central"><span>DADAR EAST</span><strong>Central · DR</strong><small>Lakhamsi Nappu Road, Swaminarayan Temple and Dadar TT.</small></section>
+      </div>
+      <div class="notice"><b aria-hidden="true">!</b><p>Bridge access can change. Read the sign at the foot of the stairs before crossing.</p></div>
+      <a class="button" href="#q/bridge">How do I cross?</a>
+    </section>
+
+    <section class="wrap inner" data-view="help" hidden>
+      <p class="eyebrow">QUICK HELP</p>
+      <h1>Need help now?</h1>
+      <p class="intro">For help in person, look for uniformed railway staff, an enquiry counter, or the railway police.</p>
+      <div class="contacts" id="contacts"></div>
+      <section class="paper"><h2>Lost a bag or phone?</h2><p>Keep the train, coach and time handy. Call Mumbai Railway Police or report it at the railway police station. Ask the Station Master about items handed in. Use <a href="https://www.ceir.gov.in/">CEIR</a> to report and block a lost phone.</p><a href="#q/staff">More ways to find help</a></section>
+      <p class="muted small">Phone numbers checked against official directories on 18 December 2026. Source links appear below each contact.</p>
+    </section>
+
+    <section class="wrap inner" data-view="route" hidden>
+      <p class="eyebrow">PERSONAL CHECKLIST</p>
+      <h1>My route</h1>
+      <p class="intro">Fill in what you know. Check the indicator again before boarding.</p>
+      <form id="route-form" class="paper route-form">
+        <label>Train or destination<input name="destination" maxlength="120" placeholder="Where are you going?"></label>
+        <label>Railway<select name="railway" aria-label="Railway"><option value="">Choose a railway</option><option>Western (DDR)</option><option>Central (DR)</option></select></label>
+        <label>Direction<select name="direction" aria-label="Direction"><option value="">Choose a direction</option><option>Towards the city (south)</option><option>Towards the suburbs (north)</option></select></label>
+        <label>Train type<select name="service" aria-label="Train type"><option value="">Choose a train type</option><option>Fast</option><option>Slow</option><option>Long-distance</option></select></label>
+        <label>Platform<input name="platform" maxlength="12" placeholder="Check the board"></label>
+        <label>Exit side<select name="exit" aria-label="Exit side"><option value="">Choose an exit</option><option>Dadar West</option><option>Dadar East</option></select></label>
+        <label class="full">Meeting landmark<input name="landmark" maxlength="120" placeholder="Where will you meet if separated?"></label>
+        <label class="full">Notes<textarea name="notes" rows="4" maxlength="2000" placeholder="Anything you want to remember"></textarea></label>
+        <div class="full route-actions"><button class="button" type="submit">Save route</button><button class="text-button" type="button" id="reset-route">Clear fields</button></div>
+        <p class="full muted small" id="route-status" role="status">Your route and notes are stored in this browser when you save.</p>
+      </form>
+    </section>
+
+    <section class="wrap inner" data-view="about" hidden>
+      <p class="eyebrow">ABOUT THE PROJECT</p>
+      <h1>Why this guide exists</h1>
+      <p class="intro"><em>Where Do I Go?</em> grew out of <em>When Everything Wants to Be Seen</em>, Khushi Chawan’s communication design research at Dadar Railway Station.</p>
+      <section class="paper"><h2>How passengers find their way</h2><p>Across three visits in August 2026, the research team used photographs, field notes, observation, visual documentation and behaviour mapping. Passengers searched, interpreted, moved, waited and checked again. They combined boards and phones with landmarks and conversations, especially at decision points.</p><p>The guide turns those observations into a question finder, an indicator decoder, an approach for checking two sources, and a routine for finding your bearings again.</p></section>
+      <section class="paper"><h2>About the station information</h2><p>This is an independent student guide. The print guide records a November 2026 fact review. Its map and landmarks come from fieldwork. For changes to platforms, train stops or bridge access, follow current station information. Passenger usability testing was planned in the project presentation.</p><p><a href="https://rb.indianrailways.gov.in/uploads/directorate/civil_engg/pdf/2022/CR%20CSTM%20Mumbai%20Divn%20Map%202022.pdf#page=1">Railway station codes</a> · <a href="https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-diary-thursday-dossier-23437255">Platform renumbering</a> · <a href="https://indianrailways.gov.in/public/cms/downloadCmsDoc?filePath=%2Fopt%2Fmount%2FIndianRailways%2FuploadedFile%2F178479031420522JUL2026-4.pdf#page=1">RailOne and RailMadad</a></p></section>
+      <p>Khushi Chawan · Communication Design · ATLAS SkillTech University · 2026</p>
+    </section>
+
+    <section class="wrap inner" data-view="install" hidden>
+      <p class="eyebrow">PHONE APP</p>
+      <h1>Keep the guide handy</h1>
+      <p class="intro">Add the guide to your home screen. After the guide finishes downloading, its answers and map can open without a connection.</p>
+      <button class="button" type="button" id="install-app" hidden>Install app</button>
+      <p id="install-status" role="status" class="muted"></p>
+      <div class="paper"><h2>Android</h2><p>In Chrome, open the browser menu and choose <b>Add to Home screen</b> or <b>Install app</b>.</p><h2>iPhone</h2><p>In Safari, tap <b>Share</b>, then <b>Add to Home Screen</b> and <b>Add</b>.</p></div>
+      <p>Calls and official railway sites still need phone service or internet access.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot-inner"><div><strong>Where Do I Go?</strong><p>Independent Dadar station guide by Khushi Chawan</p></div><div class="foot-links"><a href="#about">About the project</a><a href="#install">Install app</a></div></div>
+  </footer>
+</body>
+</html>
+
+
+
